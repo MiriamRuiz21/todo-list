@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Lista de Tareas</h1>
+        <p>Aplicación web para gestionar tareas</p>
+        <hr>
+    </header>
+    <main>
+        <section>
+            <h2>Agregar nueva tarea</h2>
+            <form>
+                <label for="task">Tarea:</label><br>
+                <input type="text" id="task" name="task" placeholder="Escribe una tarea"><br><br>
+                <button type="submit">Agregar tarea</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Mis tareas</h2>
+            <ul>
+                <li>
+                    <span>Estudiar para el examen</span>
+                    <button>Completada</button>
+                    <button>Eliminar</button>
+                </li>
+                <li>
+                    <span>Hacer la tarea de programación</span>
+                    <button>Completada</button>
+                    <button>Eliminar</button>
+                </li>
+                <li>
+                    <span>Descansar y organizar el día</span>
+                    <button>Completada</button>
+                    <button>Eliminar</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>Prueba Técnica – Todo List | HTML5, CSS3, JavaScript</p>
+        <p>Ruiz Loredo Miriam Wendoline</p>
+    </footer>
+
+<div id="filters">
+    <button data-filter="all">Todas</button>
+    <button data-filter="pending">Pendientes</button>
+    <button data-filter="completed">Completadas</button>
+</div>
+
+<p id="counter">Tareas pendientes: 0</p>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
