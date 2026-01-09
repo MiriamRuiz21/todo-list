@@ -31,3 +31,4 @@ El objetivo del proyecto es demostrar el manejo de estructura semántica, estilo
 
 ##  Autor
 Miriam Wendoline Ruiz Loredo
+Proyecto desarrollado como práctica académica para la Universidad Tecnológica de San Juan del Río
